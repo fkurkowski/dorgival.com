@@ -2,8 +2,8 @@
 import * as THREE from 'three';
 import PATH from './tongue.json';
 
-const HALF_WIDTH = 0.088;
-const HALF_THICKNESS = 0.0125;
+const HALF_WIDTH = 0.083;
+const HALF_THICKNESS = 0.0118;
 const RINGS = 72;
 const SIDES = 72;
 

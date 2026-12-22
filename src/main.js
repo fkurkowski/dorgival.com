@@ -62,7 +62,7 @@ resize();
 const query = new URLSearchParams(location.search);
 const start = query.get('az');
 const azimuth = THREE.MathUtils.degToRad(start === null ? 18 : Number(start));
-const distance = Number(query.get('d')) || Math.max(5, 4.1 / camera.aspect);
+const distance = Number(query.get('d')) || Math.max(5.4, 4.5 / camera.aspect);
 if (query.has('ty')) controls.target.set(0, Number(query.get('ty')), Number(query.get('tz') ?? 0.1));
 camera.position.set(Math.sin(azimuth) * distance, Number(query.get('y')) || 1.35, controls.target.z + Math.cos(azimuth) * distance);
 

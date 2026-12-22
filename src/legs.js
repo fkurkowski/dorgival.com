@@ -3,8 +3,9 @@ import * as THREE from 'three';
 import joints from './joints.json';
 
 const DROP = 0.47;
-const FRONT_Z = 0.42;
-const REAR_Z = -0.68;
+const hipZ = (end) => (joints[`${end}R`][1][2] + joints[`${end}L`][1][2]) / 2;
+const FRONT_Z = hipZ('fore');
+const REAR_Z = hipZ('hind');
 
 const ease = (t) => t * t * (3 - 2 * t);
 const clamp01 = (t) => Math.min(1, Math.max(0, t));
