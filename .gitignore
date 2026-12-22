@@ -1,0 +1,22 @@
+# Everything is ignored unless listed here, so only the site itself gets published.
+/*
+!/.gitignore
+!/index.html
+!/package.json
+!/package-lock.json
+!/public/
+!/src/
+
+# Only the finished model and its textures may be committed from public/.
+/public/*
+!/public/dorgi.glb
+!/public/ao.webp
+!/public/coat.webp
+!/public/coat-2k.webp
+!/public/detail.webp
+!/public/detail-2k.webp
+!/public/fur.png
+!/public/ground.webp
+/src/*
+!/src/*.js
+!/src/*.json
